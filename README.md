@@ -57,7 +57,7 @@ Phishing URL Detection/ <br>
 │       └── result.html # Classification Result<br>
 │
 ├── app.py # Flask Application<br>
-└── requirements.txt # Dependencies<br>
+|   requirements.txt # Dependencies<br>
 
 ---
 
