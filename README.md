@@ -43,20 +43,20 @@ Phishing attacks persistently compromise user security by manipulating individua
 ## 🏗️ Project Architecture
 Phishing URL Detection/ <br>
 │
-├── dataset/
-│ └── dataset_phishing.csv<br>
+├── dataset/ <br>
+│ └── dataset_phishing.csv
 │
-├── static/
+├── static/<br>
 │ └── style.css
 │
-├── templates/
-│ ├── index.html # Home/Landing Page
-│ ├── login.html # User Login
-│ ├── register.html # User Registration
-│ ├── dashboard.html # URL Evaluation Interface
-│ └── result.html # Classification Result
+├── templates/<br>
+│ ├── index.html # Home/Landing Page <br>
+│ ├── login.html # User Login<br>
+│ ├── register.html # User Registration<br>
+│ ├── dashboard.html # URL Evaluation Interface<br>
+│ └── result.html # Classification Result<br>
 │
-├── app.py # Flask Application
+├── app.py # Flask Application<br>
 └── requirements.txt # Dependencies
 
 ---
