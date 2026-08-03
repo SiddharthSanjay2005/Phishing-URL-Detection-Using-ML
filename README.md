@@ -194,12 +194,12 @@ Open your browser and navigate to: http://127.0.0.1:5000
 
 ## 📁 requirements.txt:
 
-pandas
-numpy
-scikit-learn
-flask
-matplotlib
-joblib
+pandas <br>
+numpy <br>
+scikit-learn <br>
+flask <br>
+matplotlib <br>
+joblib <br>
 
 ---
 
