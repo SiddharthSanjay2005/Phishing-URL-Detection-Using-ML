@@ -1,6 +1,6 @@
 # Phishing URL Detection using Machine Learning
 
-> An intelligent system to detect phishing URLs in real-time using Machine Learning algorithms.
+An intelligent system to detect phishing URLs in real-time using Machine Learning algorithms.
 
 ---
 
