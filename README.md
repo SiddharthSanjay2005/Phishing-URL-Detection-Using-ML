@@ -41,10 +41,10 @@ Phishing attacks persistently compromise user security by manipulating individua
 ---
 
 ## 🏗️ Project Architecture
-Phishing URL Detection/
+Phishing URL Detection/ <br>
 │
 ├── dataset/
-│ └── dataset_phishing.csv
+│ └── dataset_phishing.csv<br>
 │
 ├── static/
 │ └── style.css
